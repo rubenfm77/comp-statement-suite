@@ -1,0 +1,855 @@
+{
+  "employees": [
+    {
+      "employee_id": "EMP0001",
+      "name": "William Jennings",
+      "department": "Strategy",
+      "level": "C",
+      "region": "Singapore",
+      "hire_year": 2018,
+      "base_salary": 99000,
+      "bonus": 57000,
+      "equity": 25500,
+      "total_comp": 181500,
+      "manager_id": "EMP0194"
+    },
+    {
+      "employee_id": "EMP0002",
+      "name": "Lesley Wilson-Newman",
+      "department": "Treasury",
+      "level": "B",
+      "region": "Hong Kong",
+      "hire_year": 2011,
+      "base_salary": 85000,
+      "bonus": 24000,
+      "equity": 6500,
+      "total_comp": 115500,
+      "manager_id": "EMP0030"
+    },
+    {
+      "employee_id": "EMP0003",
+      "name": "Abdul Hopkins",
+      "department": "Operations",
+      "level": "D",
+      "region": "Hong Kong",
+      "hire_year": 2010,
+      "base_salary": 189000,
+      "bonus": 121500,
+      "equity": 132000,
+      "total_comp": 442500,
+      "manager_id": null
+    },
+    {
+      "employee_id": "EMP0004",
+      "name": "Mrs Lauren Green",
+      "department": "Strategy",
+      "level": "C",
+      "region": "Frankfurt",
+      "hire_year": 2019,
+      "base_salary": 114000,
+      "bonus": 37500,
+      "equity": 32000,
+      "total_comp": 183500,
+      "manager_id": "EMP0194"
+    },
+    {
+      "employee_id": "EMP0005",
+      "name": "Tina Foster",
+      "department": "Compliance",
+      "level": "A",
+      "region": "Dubai",
+      "hire_year": 2022,
+      "base_salary": 33000,
+      "bonus": 2500,
+      "equity": 0,
+      "total_comp": 35500,
+      "manager_id": "EMP0007"
+    },
+    {
+      "employee_id": "EMP0006",
+      "name": "Nigel Edwards",
+      "department": "Sales",
+      "level": "E",
+      "region": "New York",
+      "hire_year": 2021,
+      "base_salary": 240000,
+      "bonus": 345000,
+      "equity": 230500,
+      "total_comp": 815500,
+      "manager_id": null
+    },
+    {
+      "employee_id": "EMP0007",
+      "name": "Abdul Burton-Patterson",
+      "department": "Compliance",
+      "level": "C",
+      "region": "Paris",
+      "hire_year": 2022,
+      "base_salary": 87000,
+      "bonus": 26000,
+      "equity": 9500,
+      "total_comp": 122500,
+      "manager_id": "EMP0073"
+    },
+    {
+      "employee_id": "EMP0008",
+      "name": "Sarah Reed-Walsh",
+      "department": "Finance",
+      "level": "C",
+      "region": "New York",
+      "hire_year": 2019,
+      "base_salary": 121000,
+      "bonus": 45000,
+      "equity": 32500,
+      "total_comp": 198500,
+      "manager_id": "EMP0014"
+    },
+    {
+      "employee_id": "EMP0009",
+      "name": "Miss Olivia Bryan",
+      "department": "Strategy",
+      "level": "A",
+      "region": "Zurich",
+      "hire_year": 2011,
+      "base_salary": 33000,
+      "bonus": 4500,
+      "equity": 0,
+      "total_comp": 37500,
+      "manager_id": "EMP0001"
+    },
+    {
+      "employee_id": "EMP0010",
+      "name": "Dr Lee Green",
+      "department": "Risk",
+      "level": "B",
+      "region": "Dubai",
+      "hire_year": 2021,
+      "base_salary": 75000,
+      "bonus": 20500,
+      "equity": 4000,
+      "total_comp": 99500,
+      "manager_id": "EMP0031"
+    },
+    {
+      "employee_id": "EMP0011",
+      "name": "Eleanor Baker",
+      "department": "Finance",
+      "level": "B",
+      "region": "Dubai",
+      "hire_year": 2018,
+      "base_salary": 59000,
+      "bonus": 10000,
+      "equity": 6000,
+      "total_comp": 75000,
+      "manager_id": "EMP0008"
+    },
+    {
+      "employee_id": "EMP0012",
+      "name": "Wayne Gough",
+      "department": "Technology",
+      "level": "D",
+      "region": "Amsterdam",
+      "hire_year": 2021,
+      "base_salary": 174000,
+      "bonus": 163500,
+      "equity": 63000,
+      "total_comp": 400500,
+      "manager_id": null
+    },
+    {
+      "employee_id": "EMP0013",
+      "name": "Bernard Wilkinson-Simpson",
+      "department": "Technology",
+      "level": "C",
+      "region": "Hong Kong",
+      "hire_year": 2011,
+      "base_salary": 118000,
+      "bonus": 42000,
+      "equity": 18000,
+      "total_comp": 178000,
+      "manager_id": "EMP0012"
+    },
+    {
+      "employee_id": "EMP0014",
+      "name": "Mrs Julia Harris",
+      "department": "Finance",
+      "level": "D",
+      "region": "Paris",
+      "hire_year": 2020,
+      "base_salary": 199000,
+      "bonus": 168000,
+      "equity": 64000,
+      "total_comp": 431000,
+      "manager_id": null
+    },
+    {
+      "employee_id": "EMP0015",
+      "name": "Dylan Young",
+      "department": "Risk",
+      "level": "B",
+      "region": "Singapore",
+      "hire_year": 2016,
+      "base_salary": 72000,
+      "bonus": 11500,
+      "equity": 10000,
+      "total_comp": 93500,
+      "manager_id": "EMP0031"
+    },
+    {
+      "employee_id": "EMP0016",
+      "name": "Ms Lindsey Rees",
+      "department": "HR",
+      "level": "A",
+      "region": "Singapore",
+      "hire_year": 2020,
+      "base_salary": 35000,
+      "bonus": 2000,
+      "equity": 0,
+      "total_comp": 37000,
+      "manager_id": "EMP0022"
+    },
+    {
+      "employee_id": "EMP0017",
+      "name": "Geoffrey Griffin",
+      "department": "Strategy",
+      "level": "B",
+      "region": "Madrid",
+      "hire_year": 2013,
+      "base_salary": 84000,
+      "bonus": 18500,
+      "equity": 11000,
+      "total_comp": 113500,
+      "manager_id": "EMP0001"
+    },
+    {
+      "employee_id": "EMP0018",
+      "name": "Megan Taylor",
+      "department": "Finance",
+      "level": "A",
+      "region": "Madrid",
+      "hire_year": 2019,
+      "base_salary": 43000,
+      "bonus": 3000,
+      "equity": 0,
+      "total_comp": 46000,
+      "manager_id": "EMP0008"
+    },
+    {
+      "employee_id": "EMP0019",
+      "name": "Miss Carole Woods",
+      "department": "Technology",
+      "level": "D",
+      "region": "London",
+      "hire_year": 2013,
+      "base_salary": 151000,
+      "bonus": 125500,
+      "equity": 87500,
+      "total_comp": 364000,
+      "manager_id": null
+    },
+    {
+      "employee_id": "EMP0020",
+      "name": "Ms Sheila Evans",
+      "department": "Sales",
+      "level": "C",
+      "region": "Frankfurt",
+      "hire_year": 2019,
+      "base_salary": 127000,
+      "bonus": 44000,
+      "equity": 25500,
+      "total_comp": 196500,
+      "manager_id": "EMP0024"
+    }
+  ],
+  "scenarios": [
+    {
+      "employee_id": "EMP0001",
+      "scenario": "base",
+      "base_salary": 99000,
+      "bonus": 57000,
+      "equity": 25500,
+      "total_comp": 181500
+    },
+    {
+      "employee_id": "EMP0001",
+      "scenario": "target",
+      "base_salary": 104000,
+      "bonus": 65500,
+      "equity": 30500,
+      "total_comp": 200000
+    },
+    {
+      "employee_id": "EMP0001",
+      "scenario": "stretch",
+      "base_salary": 111000,
+      "bonus": 80000,
+      "equity": 41000,
+      "total_comp": 232000
+    },
+    {
+      "employee_id": "EMP0002",
+      "scenario": "base",
+      "base_salary": 85000,
+      "bonus": 24000,
+      "equity": 6500,
+      "total_comp": 115500
+    },
+    {
+      "employee_id": "EMP0002",
+      "scenario": "target",
+      "base_salary": 89000,
+      "bonus": 27500,
+      "equity": 8000,
+      "total_comp": 124500
+    },
+    {
+      "employee_id": "EMP0002",
+      "scenario": "stretch",
+      "base_salary": 95000,
+      "bonus": 33500,
+      "equity": 10500,
+      "total_comp": 139000
+    },
+    {
+      "employee_id": "EMP0003",
+      "scenario": "base",
+      "base_salary": 189000,
+      "bonus": 121500,
+      "equity": 132000,
+      "total_comp": 442500
+    },
+    {
+      "employee_id": "EMP0003",
+      "scenario": "target",
+      "base_salary": 198500,
+      "bonus": 139500,
+      "equity": 158500,
+      "total_comp": 496500
+    },
+    {
+      "employee_id": "EMP0003",
+      "scenario": "stretch",
+      "base_salary": 211500,
+      "bonus": 170000,
+      "equity": 211000,
+      "total_comp": 592500
+    },
+    {
+      "employee_id": "EMP0004",
+      "scenario": "base",
+      "base_salary": 114000,
+      "bonus": 37500,
+      "equity": 32000,
+      "total_comp": 183500
+    },
+    {
+      "employee_id": "EMP0004",
+      "scenario": "target",
+      "base_salary": 119500,
+      "bonus": 43000,
+      "equity": 38500,
+      "total_comp": 201000
+    },
+    {
+      "employee_id": "EMP0004",
+      "scenario": "stretch",
+      "base_salary": 127500,
+      "bonus": 52500,
+      "equity": 51000,
+      "total_comp": 231000
+    },
+    {
+      "employee_id": "EMP0005",
+      "scenario": "base",
+      "base_salary": 33000,
+      "bonus": 2500,
+      "equity": 0,
+      "total_comp": 35500
+    },
+    {
+      "employee_id": "EMP0005",
+      "scenario": "target",
+      "base_salary": 34500,
+      "bonus": 3000,
+      "equity": 0,
+      "total_comp": 37500
+    },
+    {
+      "employee_id": "EMP0005",
+      "scenario": "stretch",
+      "base_salary": 37000,
+      "bonus": 3500,
+      "equity": 0,
+      "total_comp": 40500
+    },
+    {
+      "employee_id": "EMP0006",
+      "scenario": "base",
+      "base_salary": 240000,
+      "bonus": 345000,
+      "equity": 230500,
+      "total_comp": 815500
+    },
+    {
+      "employee_id": "EMP0006",
+      "scenario": "target",
+      "base_salary": 252000,
+      "bonus": 396500,
+      "equity": 276500,
+      "total_comp": 925000
+    },
+    {
+      "employee_id": "EMP0006",
+      "scenario": "stretch",
+      "base_salary": 269000,
+      "bonus": 483000,
+      "equity": 369000,
+      "total_comp": 1121000
+    },
+    {
+      "employee_id": "EMP0007",
+      "scenario": "base",
+      "base_salary": 87000,
+      "bonus": 26000,
+      "equity": 9500,
+      "total_comp": 122500
+    },
+    {
+      "employee_id": "EMP0007",
+      "scenario": "target",
+      "base_salary": 91500,
+      "bonus": 30000,
+      "equity": 11500,
+      "total_comp": 133000
+    },
+    {
+      "employee_id": "EMP0007",
+      "scenario": "stretch",
+      "base_salary": 97500,
+      "bonus": 36500,
+      "equity": 15000,
+      "total_comp": 149000
+    },
+    {
+      "employee_id": "EMP0008",
+      "scenario": "base",
+      "base_salary": 121000,
+      "bonus": 45000,
+      "equity": 32500,
+      "total_comp": 198500
+    },
+    {
+      "employee_id": "EMP0008",
+      "scenario": "target",
+      "base_salary": 127000,
+      "bonus": 51500,
+      "equity": 39000,
+      "total_comp": 217500
+    },
+    {
+      "employee_id": "EMP0008",
+      "scenario": "stretch",
+      "base_salary": 135500,
+      "bonus": 63000,
+      "equity": 52000,
+      "total_comp": 250500
+    },
+    {
+      "employee_id": "EMP0009",
+      "scenario": "base",
+      "base_salary": 33000,
+      "bonus": 4500,
+      "equity": 0,
+      "total_comp": 37500
+    },
+    {
+      "employee_id": "EMP0009",
+      "scenario": "target",
+      "base_salary": 34500,
+      "bonus": 5000,
+      "equity": 0,
+      "total_comp": 39500
+    },
+    {
+      "employee_id": "EMP0009",
+      "scenario": "stretch",
+      "base_salary": 37000,
+      "bonus": 6500,
+      "equity": 0,
+      "total_comp": 43500
+    },
+    {
+      "employee_id": "EMP0010",
+      "scenario": "base",
+      "base_salary": 75000,
+      "bonus": 20500,
+      "equity": 4000,
+      "total_comp": 99500
+    },
+    {
+      "employee_id": "EMP0010",
+      "scenario": "target",
+      "base_salary": 79000,
+      "bonus": 23500,
+      "equity": 5000,
+      "total_comp": 107500
+    },
+    {
+      "employee_id": "EMP0010",
+      "scenario": "stretch",
+      "base_salary": 84000,
+      "bonus": 28500,
+      "equity": 6500,
+      "total_comp": 119000
+    },
+    {
+      "employee_id": "EMP0011",
+      "scenario": "base",
+      "base_salary": 59000,
+      "bonus": 10000,
+      "equity": 6000,
+      "total_comp": 75000
+    },
+    {
+      "employee_id": "EMP0011",
+      "scenario": "target",
+      "base_salary": 62000,
+      "bonus": 11500,
+      "equity": 7000,
+      "total_comp": 80500
+    },
+    {
+      "employee_id": "EMP0011",
+      "scenario": "stretch",
+      "base_salary": 66000,
+      "bonus": 14000,
+      "equity": 9500,
+      "total_comp": 89500
+    },
+    {
+      "employee_id": "EMP0012",
+      "scenario": "base",
+      "base_salary": 174000,
+      "bonus": 163500,
+      "equity": 63000,
+      "total_comp": 400500
+    },
+    {
+      "employee_id": "EMP0012",
+      "scenario": "target",
+      "base_salary": 182500,
+      "bonus": 188000,
+      "equity": 75500,
+      "total_comp": 446000
+    },
+    {
+      "employee_id": "EMP0012",
+      "scenario": "stretch",
+      "base_salary": 195000,
+      "bonus": 229000,
+      "equity": 101000,
+      "total_comp": 525000
+    },
+    {
+      "employee_id": "EMP0013",
+      "scenario": "base",
+      "base_salary": 118000,
+      "bonus": 42000,
+      "equity": 18000,
+      "total_comp": 178000
+    },
+    {
+      "employee_id": "EMP0013",
+      "scenario": "target",
+      "base_salary": 124000,
+      "bonus": 48500,
+      "equity": 21500,
+      "total_comp": 194000
+    },
+    {
+      "employee_id": "EMP0013",
+      "scenario": "stretch",
+      "base_salary": 132000,
+      "bonus": 59000,
+      "equity": 29000,
+      "total_comp": 220000
+    },
+    {
+      "employee_id": "EMP0014",
+      "scenario": "base",
+      "base_salary": 199000,
+      "bonus": 168000,
+      "equity": 64000,
+      "total_comp": 431000
+    },
+    {
+      "employee_id": "EMP0014",
+      "scenario": "target",
+      "base_salary": 209000,
+      "bonus": 193000,
+      "equity": 77000,
+      "total_comp": 479000
+    },
+    {
+      "employee_id": "EMP0014",
+      "scenario": "stretch",
+      "base_salary": 223000,
+      "bonus": 235000,
+      "equity": 102500,
+      "total_comp": 560500
+    },
+    {
+      "employee_id": "EMP0015",
+      "scenario": "base",
+      "base_salary": 72000,
+      "bonus": 11500,
+      "equity": 10000,
+      "total_comp": 93500
+    },
+    {
+      "employee_id": "EMP0015",
+      "scenario": "target",
+      "base_salary": 75500,
+      "bonus": 13000,
+      "equity": 12000,
+      "total_comp": 100500
+    },
+    {
+      "employee_id": "EMP0015",
+      "scenario": "stretch",
+      "base_salary": 80500,
+      "bonus": 16000,
+      "equity": 16000,
+      "total_comp": 112500
+    },
+    {
+      "employee_id": "EMP0016",
+      "scenario": "base",
+      "base_salary": 35000,
+      "bonus": 2000,
+      "equity": 0,
+      "total_comp": 37000
+    },
+    {
+      "employee_id": "EMP0016",
+      "scenario": "target",
+      "base_salary": 37000,
+      "bonus": 2500,
+      "equity": 0,
+      "total_comp": 39500
+    },
+    {
+      "employee_id": "EMP0016",
+      "scenario": "stretch",
+      "base_salary": 39000,
+      "bonus": 3000,
+      "equity": 0,
+      "total_comp": 42000
+    },
+    {
+      "employee_id": "EMP0017",
+      "scenario": "base",
+      "base_salary": 84000,
+      "bonus": 18500,
+      "equity": 11000,
+      "total_comp": 113500
+    },
+    {
+      "employee_id": "EMP0017",
+      "scenario": "target",
+      "base_salary": 88000,
+      "bonus": 21500,
+      "equity": 13000,
+      "total_comp": 122500
+    },
+    {
+      "employee_id": "EMP0017",
+      "scenario": "stretch",
+      "base_salary": 94000,
+      "bonus": 26000,
+      "equity": 17500,
+      "total_comp": 137500
+    },
+    {
+      "employee_id": "EMP0018",
+      "scenario": "base",
+      "base_salary": 43000,
+      "bonus": 3000,
+      "equity": 0,
+      "total_comp": 46000
+    },
+    {
+      "employee_id": "EMP0018",
+      "scenario": "target",
+      "base_salary": 45000,
+      "bonus": 3500,
+      "equity": 0,
+      "total_comp": 48500
+    },
+    {
+      "employee_id": "EMP0018",
+      "scenario": "stretch",
+      "base_salary": 48000,
+      "bonus": 4000,
+      "equity": 0,
+      "total_comp": 52000
+    },
+    {
+      "employee_id": "EMP0019",
+      "scenario": "base",
+      "base_salary": 151000,
+      "bonus": 125500,
+      "equity": 87500,
+      "total_comp": 364000
+    },
+    {
+      "employee_id": "EMP0019",
+      "scenario": "target",
+      "base_salary": 158500,
+      "bonus": 144500,
+      "equity": 105000,
+      "total_comp": 408000
+    },
+    {
+      "employee_id": "EMP0019",
+      "scenario": "stretch",
+      "base_salary": 169000,
+      "bonus": 175500,
+      "equity": 140000,
+      "total_comp": 484500
+    },
+    {
+      "employee_id": "EMP0020",
+      "scenario": "base",
+      "base_salary": 127000,
+      "bonus": 44000,
+      "equity": 25500,
+      "total_comp": 196500
+    },
+    {
+      "employee_id": "EMP0020",
+      "scenario": "target",
+      "base_salary": 133500,
+      "bonus": 50500,
+      "equity": 30500,
+      "total_comp": 214500
+    },
+    {
+      "employee_id": "EMP0020",
+      "scenario": "stretch",
+      "base_salary": 142000,
+      "bonus": 61500,
+      "equity": 41000,
+      "total_comp": 244500
+    }
+  ],
+  "dept_summary": [
+    {
+      "department": "Sales",
+      "headcount": 22,
+      "median_base": 102500.0,
+      "median_bonus": 44500.0,
+      "median_total": 163000.0
+    },
+    {
+      "department": "Compliance",
+      "headcount": 19,
+      "median_base": 86000.0,
+      "median_bonus": 26000.0,
+      "median_total": 122500.0
+    },
+    {
+      "department": "Technology",
+      "headcount": 18,
+      "median_base": 84500.0,
+      "median_bonus": 26750.0,
+      "median_total": 118250.0
+    },
+    {
+      "department": "Operations",
+      "headcount": 13,
+      "median_base": 83000.0,
+      "median_bonus": 16500.0,
+      "median_total": 108500.0
+    },
+    {
+      "department": "Risk",
+      "headcount": 18,
+      "median_base": 76000.0,
+      "median_bonus": 21000.0,
+      "median_total": 102750.0
+    },
+    {
+      "department": "Legal",
+      "headcount": 25,
+      "median_base": 73000.0,
+      "median_bonus": 18000.0,
+      "median_total": 97000.0
+    },
+    {
+      "department": "Treasury",
+      "headcount": 16,
+      "median_base": 69000.0,
+      "median_bonus": 19750.0,
+      "median_total": 96250.0
+    },
+    {
+      "department": "Strategy",
+      "headcount": 26,
+      "median_base": 68000.0,
+      "median_bonus": 17750.0,
+      "median_total": 92000.0
+    },
+    {
+      "department": "Finance",
+      "headcount": 29,
+      "median_base": 65000.0,
+      "median_bonus": 16000.0,
+      "median_total": 85500.0
+    },
+    {
+      "department": "HR",
+      "headcount": 14,
+      "median_base": 62000.0,
+      "median_bonus": 14500.0,
+      "median_total": 82750.0
+    }
+  ],
+  "level_summary": [
+    {
+      "level": "A",
+      "headcount": 55,
+      "median_base": 41000.0,
+      "median_bonus": 4000.0,
+      "median_total": 46000.0
+    },
+    {
+      "level": "B",
+      "headcount": 63,
+      "median_base": 70000.0,
+      "median_bonus": 16000.0,
+      "median_total": 93000.0
+    },
+    {
+      "level": "C",
+      "headcount": 47,
+      "median_base": 107000.0,
+      "median_bonus": 44000.0,
+      "median_total": 171000.0
+    },
+    {
+      "level": "D",
+      "headcount": 27,
+      "median_base": 169000.0,
+      "median_bonus": 136500.0,
+      "median_total": 394500.0
+    },
+    {
+      "level": "E",
+      "headcount": 8,
+      "median_base": 282500.0,
+      "median_bonus": 342750.0,
+      "median_total": 899750.0
+    }
+  ]
+}

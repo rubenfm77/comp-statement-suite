@@ -1,10 +1,11 @@
 /**
- * AuthContext — stores session token in React state only.
- * Token is NEVER written to localStorage or sessionStorage.
+ * AuthContext — token in React state only, never localStorage.
+ * Falls back to demo mode (bundled JSON) when no API is configured.
  */
 import React, { createContext, useCallback, useContext, useState } from "react";
 import axios from "axios";
 import { setAuthToken } from "../api/client";
+import { isDemoMode, getDemoToken, getDemoUser } from "../demo";
 
 const API_URL = import.meta.env.VITE_API_URL ?? "http://localhost:8000";
 
@@ -29,7 +30,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [user,  setUser]  = useState<SessionUser | null>(null);
 
   const logout = useCallback(() => {
-    if (token) {
+    if (token && !isDemoMode()) {
       axios.post(`${API_URL}/auth/logout`, null, {
         headers: { Authorization: `Bearer ${token}` },
       }).catch(() => {});
@@ -40,17 +41,21 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   }, [token]);
 
   const login = useCallback(async (username: string, password: string) => {
+    // Demo mode: any credentials accepted, data comes from bundled JSON
+    if (isDemoMode()) {
+      const demoUser = getDemoUser();
+      const demoToken = getDemoToken();
+      setToken(demoToken);
+      setAuthToken(demoToken);
+      setUser({ ...demoUser, username: username || demoUser.username });
+      return;
+    }
     const { data } = await axios.post<{
       token: string; user_id: string; username: string; role: string; employee_id: string;
     }>(`${API_URL}/auth/login`, { username, password });
     setToken(data.token);
     setAuthToken(data.token);
-    setUser({
-      userId:     data.user_id,
-      username:   data.username,
-      role:       data.role,
-      employeeId: data.employee_id,
-    });
+    setUser({ userId: data.user_id, username: data.username, role: data.role, employeeId: data.employee_id });
   }, []);
 
   return (

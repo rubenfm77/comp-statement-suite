@@ -39,7 +39,7 @@ export default function Login() {
             {loading ? 'Signing in…' : 'Sign In'}
           </button>
         </form>
-        <p style={s.hint}>Demo password: <code>CompSuite2025!</code> — see DEMO_CREDENTIALS.md</p>
+        <p style={s.hint}>Demo mode: any username/password accepted — data is bundled JSON</p>
       </div>
     </div>
   );

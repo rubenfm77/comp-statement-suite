@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useAuth } from '../contexts/AuthContext';
-import { getDashboard, getScenarios, DashboardSummary, Scenario } from '../api/compensation';
+import { getDashboard, DashboardSummary } from '../api/compensation';
 import MetricCard from '../components/MetricCard';
 
 type Page = 'statement' | 'scenarios' | 'team';
