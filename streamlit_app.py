@@ -1,19 +1,19 @@
 """
 Streamlit Cloud entry point for this monorepo.
-Streamlit Cloud looks for streamlit_app.py at the repo root by default.
-This file loads apps/streamlit/app.py with correct __file__ resolution
-so all sys.path and data-file lookups inside app.py still work.
+Uses exec() with an explicit __file__ so all path resolution inside
+apps/streamlit/app.py still works (sys.path insert, CSV lookups, etc.).
 """
 import sys
-import importlib.util
 from pathlib import Path
 
-_root = Path(__file__).parent
-sys.path.insert(0, str(_root))
+_root     = Path(__file__).parent
+_app_path = _root / "apps" / "streamlit" / "app.py"
 
-spec = importlib.util.spec_from_file_location(
-    "comp_streamlit_app",
-    str(_root / "apps" / "streamlit" / "app.py"),
+# Repo root on path so `from core.xxx import ...` works
+if str(_root) not in sys.path:
+    sys.path.insert(0, str(_root))
+
+exec(  # noqa: S102
+    compile(_app_path.read_text(encoding="utf-8"), str(_app_path), "exec"),
+    {"__file__": str(_app_path), "__name__": "__main__"},
 )
-mod = importlib.util.module_from_spec(spec)   # type: ignore[arg-type]
-spec.loader.exec_module(mod)                  # type: ignore[union-attr]
