@@ -11,6 +11,12 @@
 
 **Three delivery options for an HR Compensation Self-Service Portal** — one shared core, zero external dependencies.
 
+| Layer | Live |
+|---|---|
+| 🟠 Streamlit POC | **[comp-statement-suite.streamlit.app](https://comp-statement-suite-k56tsnqbfthkv4yym3kimc.streamlit.app/)** |
+| 🔵 React SPA | **[comp-statement-suite.vercel.app](https://comp-statement-suite.vercel.app/)** |
+| 🟡 Power BI HTML | **[Open dashboard](https://htmlpreview.github.io/?https://github.com/rubenfm77/comp-statement-suite/blob/main/powerbi/dashboard.html)** |
+
 All 200 employees are synthetic (generated with `numpy` seed 42 + `Faker`). No real salaries, people, or organisations.
 
 ---
@@ -44,7 +50,8 @@ comp-statement-suite/
 │   └── web/                        # Layer 2b — React + TypeScript SPA
 │       └── src/…
 │
-├── powerbi/                        # Layer 3 — Power BI documentation
+├── powerbi/                        # Layer 3 — Power BI layer
+│   ├── dashboard.html              # ← standalone HTML dashboard (open in browser)
 │   ├── data_model.md               # Star schema
 │   ├── rls_spec.md                 # USERPRINCIPALNAME() RLS
 │   ├── dax_measures.md             # All DAX measures
@@ -95,6 +102,8 @@ python core/auth/verify.py          # smoke-test: Login OK: admin (admin) -> emp
 
 ### 🟠 Layer 1 — Streamlit POC
 
+🔴 **Live:** https://comp-statement-suite-k56tsnqbfthkv4yym3kimc.streamlit.app/
+
 ```bash
 python -m streamlit run apps/streamlit/app.py
 # http://localhost:8501
@@ -102,6 +111,8 @@ python -m streamlit run apps/streamlit/app.py
 ```
 
 ### 🔵 Layer 2 — FastAPI + React
+
+🟣 **Live (demo mode — bundled data, no backend):** https://comp-statement-suite.vercel.app/
 
 ```bash
 # Backend
@@ -116,11 +127,15 @@ cd apps/web && npm install && npm run dev
 
 ### 🟡 Layer 3 — Power BI
 
-1. Run `python core/data/generate_fake.py` to get fresh CSVs
-2. Load `core/data/fake_employees.csv` and `fake_comp_scenarios.csv` via Power Query (see `powerbi/power_query.md`)
-3. Build the star schema from `powerbi/data_model.md`
-4. Paste DAX measures from `powerbi/dax_measures.md`
-5. Configure RLS per `powerbi/rls_spec.md`
+🟡 **Live HTML dashboard (no install):** https://htmlpreview.github.io/?https://github.com/rubenfm77/comp-statement-suite/blob/main/powerbi/dashboard.html
+
+The HTML dashboard (`powerbi/dashboard.html`) is a self-contained file with all 200 employees embedded — open it in any browser, zero dependencies. It includes 4 interactive tabs: Overview KPIs, Department Analysis, Employee Lookup, and Scenario Planning.
+
+To build the actual `.pbix` file in Power BI Desktop:
+1. Load `core/data/fake_employees.csv` and `fake_comp_scenarios.csv` via Power Query (see `powerbi/power_query.md`)
+2. Build the star schema from `powerbi/data_model.md`
+3. Paste DAX measures from `powerbi/dax_measures.md`
+4. Configure RLS per `powerbi/rls_spec.md`
 
 ---
 
