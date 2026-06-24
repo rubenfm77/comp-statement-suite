@@ -1,0 +1,11 @@
+user_id,username,email,role,employee_id,password_hash
+USR001,admin,admin@compbank.demo,admin,EMP0001,$2b$12$KVEwD5GIXTMjTQ3dZ2P4OubMjD7EFKUJ6zL8qpKPgfsAz8BdRvKge
+USR002,hr.manager,hr@compbank.demo,hr,EMP0002,$2b$12$VsMh5cbCo9xbYfCBivB/I.59/rEm8jFcwzdUiLdm1rEA7x1cpf5Na
+USR003,alice.manager,alice@compbank.demo,manager,EMP0003,$2b$12$hRDY5XiZUy4qPQft1N0WUOkkEcrZl.IMYI5BRSKfqckMmo.6gtuZm
+USR004,bob.employee,bob@compbank.demo,employee,EMP0004,$2b$12$IhnwnQHRjkqNLcaI5npVreVZasuFWfv32dpcV4ZVNOtg0gUdnV2gy
+USR005,carol.employee,carol@compbank.demo,employee,EMP0005,$2b$12$s49rftMvJDPBxt9z2bv8e.EXNSuAsOgvfnGs9cQ7RVxAF.4FSpLhS
+USR006,dave.manager,dave@compbank.demo,manager,EMP0006,$2b$12$/G0wJi1cL5pkI0RrcUcqfuTZbtNn21oK/5LxjHnT9N3z8pqCj1Noa
+USR007,eve.employee,eve@compbank.demo,employee,EMP0007,$2b$12$lQ66N6858YH3V/Zo9iI9fuaP/zy5gZaY40iOL02a2b3vRQzIrSIMm
+USR008,frank.hr,frank.hr@compbank.demo,hr,EMP0008,$2b$12$soe3s7/WnO7gQNDDUY0Rx.XRipdU6BYSAngwqkgNiPSUItPeITarG
+USR009,grace.employee,grace@compbank.demo,employee,EMP0009,$2b$12$3/w31h5Kf7nljpmifvSwBeh2d9X/lySImfyYMkO81WReiGaV469EW
+USR010,henry.admin,henry@compbank.demo,admin,EMP0010,$2b$12$YoM4LTNKKNaZhOox2SZXZOB6l7uWdK5Nq.f7Ck0ujYm/uTKNFJ7ju
