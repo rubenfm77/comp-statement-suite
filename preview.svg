@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="IBM Plex Mono,monospace">
+  <!-- Background -->
+  <rect width="900" height="520" fill="#0d1117"/>
+  <!-- Sidebar -->
+  <rect width="180" height="520" fill="#161b22"/>
+  <text x="20" y="44" fill="#58a6ff" font-size="13" font-weight="700">📊 Comp Suite</text>
+  <text x="20" y="66" fill="#c9d1d9" font-size="10">Ana García · Level D</text>
+  <text x="20" y="80" fill="#8b949e" font-size="9">Finance · Madrid</text>
+  <rect x="12" y="98" width="156" height="26" rx="5" fill="#21262d"/>
+  <text x="20" y="116" fill="#c9d1d9" font-size="10" font-weight="600">My Statement</text>
+  <text x="20" y="144" fill="#8b949e" font-size="10">Scenario Comparison</text>
+  <text x="20" y="168" fill="#8b949e" font-size="10">My Team</text>
+  <text x="20" y="192" fill="#8b949e" font-size="10">Company Overview</text>
+
+  <!-- Main area -->
+  <rect x="196" y="0" width="704" height="520" fill="#f6f8fa"/>
+
+  <!-- Heading -->
+  <text x="216" y="36" fill="#1a237e" font-size="16" font-weight="700">My Compensation — Ana García</text>
+  <text x="216" y="54" fill="#546e7a" font-size="10">Finance · Level D · Madrid · Hire year 2017</text>
+
+  <!-- KPI cards row -->
+  <!-- Card 1 -->
+  <rect x="216" y="68" width="152" height="72" rx="8" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="228" y="88" fill="#6b7280" font-size="9">Total Comp</text>
+  <text x="228" y="112" fill="#111827" font-size="18" font-weight="700">€287,500</text>
+  <!-- Card 2 -->
+  <rect x="378" y="68" width="152" height="72" rx="8" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="390" y="88" fill="#6b7280" font-size="9">Base Salary</text>
+  <text x="390" y="112" fill="#111827" font-size="18" font-weight="700">€162,000</text>
+  <!-- Card 3 -->
+  <rect x="540" y="68" width="152" height="72" rx="8" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="552" y="88" fill="#6b7280" font-size="9">Bonus</text>
+  <text x="552" y="112" fill="#111827" font-size="18" font-weight="700">€89,500</text>
+  <!-- Card 4 -->
+  <rect x="702" y="68" width="152" height="72" rx="8" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="714" y="88" fill="#6b7280" font-size="9">Equity</text>
+  <text x="714" y="112" fill="#111827" font-size="18" font-weight="700">€36,000</text>
+
+  <!-- Scenario section heading -->
+  <text x="216" y="170" fill="#1a237e" font-size="13" font-weight="700">Compensation Scenarios</text>
+  <text x="216" y="186" fill="#546e7a" font-size="9">Base (current) · Target · Stretch</text>
+
+  <!-- Scenario cards -->
+  <!-- Base -->
+  <rect x="216" y="196" width="198" height="130" rx="8" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="230" y="218" fill="#1a237e" font-size="11" font-weight="700">Base</text>
+  <text x="230" y="238" fill="#111" font-size="20" font-weight="700">€287,500</text>
+  <line x1="230" y1="248" x2="402" y2="248" stroke="#f3f4f6" stroke-width="1"/>
+  <text x="230" y="264" fill="#546e7a" font-size="9">Base Salary</text><text x="390" y="264" fill="#374151" font-size="9" text-anchor="end" font-weight="600">€162,000</text>
+  <text x="230" y="280" fill="#546e7a" font-size="9">Bonus</text><text x="390" y="280" fill="#374151" font-size="9" text-anchor="end" font-weight="600">€89,500</text>
+  <text x="230" y="296" fill="#546e7a" font-size="9">Equity</text><text x="390" y="296" fill="#374151" font-size="9" text-anchor="end" font-weight="600">€36,000</text>
+  <text x="230" y="318" fill="#6b7280" font-size="8">Current package</text>
+
+  <!-- Target -->
+  <rect x="424" y="196" width="198" height="130" rx="8" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="438" y="218" fill="#1a237e" font-size="11" font-weight="700">Target</text>
+  <text x="438" y="238" fill="#111" font-size="20" font-weight="700">€329,500</text>
+  <line x1="438" y1="248" x2="610" y2="248" stroke="#f3f4f6" stroke-width="1"/>
+  <text x="438" y="264" fill="#546e7a" font-size="9">Base Salary</text><text x="598" y="264" fill="#374151" font-size="9" text-anchor="end" font-weight="600">€170,000</text>
+  <text x="438" y="280" fill="#546e7a" font-size="9">Bonus</text><text x="598" y="280" fill="#374151" font-size="9" text-anchor="end" font-weight="600">€103,000</text>
+  <text x="438" y="296" fill="#546e7a" font-size="9">Equity</text><text x="598" y="296" fill="#374151" font-size="9" text-anchor="end" font-weight="600">€56,500</text>
+  <text x="438" y="318" fill="#16a34a" font-size="8" font-weight="600">+€42,000 (+14.6%) vs Base</text>
+
+  <!-- Stretch -->
+  <rect x="632" y="196" width="222" height="130" rx="8" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="646" y="218" fill="#1a237e" font-size="11" font-weight="700">Stretch</text>
+  <text x="646" y="238" fill="#111" font-size="20" font-weight="700">€393,000</text>
+  <line x1="646" y1="248" x2="842" y2="248" stroke="#f3f4f6" stroke-width="1"/>
+  <text x="646" y="264" fill="#546e7a" font-size="9">Base Salary</text><text x="840" y="264" fill="#374151" font-size="9" text-anchor="end" font-weight="600">€181,500</text>
+  <text x="646" y="280" fill="#546e7a" font-size="9">Bonus</text><text x="840" y="280" fill="#374151" font-size="9" text-anchor="end" font-weight="600">€125,500</text>
+  <text x="646" y="296" fill="#546e7a" font-size="9">Equity</text><text x="840" y="296" fill="#374151" font-size="9" text-anchor="end" font-weight="600">€86,000</text>
+  <text x="646" y="318" fill="#16a34a" font-size="8" font-weight="600">+€105,500 (+36.7%) vs Base</text>
+
+  <!-- Bottom: dept bar chart -->
+  <text x="216" y="358" fill="#1a237e" font-size="13" font-weight="700">Company Overview · Median Total Comp by Department</text>
+  <!-- Bars -->
+  <rect x="216" y="370" width="200" height="14" rx="3" fill="#1f6feb"/>
+  <text x="420" y="382" fill="#374151" font-size="9">Strategy €248k</text>
+  <rect x="216" y="390" width="185" height="14" rx="3" fill="#1f6feb" opacity=".85"/>
+  <text x="405" y="402" fill="#374151" font-size="9">Finance €229k</text>
+  <rect x="216" y="410" width="170" height="14" rx="3" fill="#1f6feb" opacity=".75"/>
+  <text x="390" y="422" fill="#374151" font-size="9">Risk €210k</text>
+  <rect x="216" y="430" width="148" height="14" rx="3" fill="#1f6feb" opacity=".65"/>
+  <text x="368" y="442" fill="#374151" font-size="9">Technology €185k</text>
+  <rect x="216" y="450" width="130" height="14" rx="3" fill="#1f6feb" opacity=".55"/>
+  <text x="350" y="462" fill="#374151" font-size="9">Operations €162k</text>
+
+  <!-- Role badges -->
+  <rect x="530" y="374" width="54" height="18" rx="4" fill="#dbeafe"/>
+  <text x="557" y="387" fill="#1e40af" font-size="8" text-anchor="middle">employee</text>
+  <rect x="590" y="374" width="46" height="18" rx="4" fill="#dcfce7"/>
+  <text x="613" y="387" fill="#166534" font-size="8" text-anchor="middle">manager</text>
+  <rect x="642" y="374" width="30" height="18" rx="4" fill="#fef9c3"/>
+  <text x="657" y="387" fill="#854d0e" font-size="8" text-anchor="middle">HR</text>
+  <rect x="678" y="374" width="36" height="18" rx="4" fill="#fce7f3"/>
+  <text x="696" y="387" fill="#9d174d" font-size="8" text-anchor="middle">admin</text>
+
+  <!-- Auth note -->
+  <rect x="530" y="400" width="320" height="60" rx="6" fill="#f8fafc" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="544" y="418" fill="#374151" font-size="9" font-weight="600">🔐 Auth — core/auth/verify.py</text>
+  <text x="544" y="433" fill="#546e7a" font-size="8">verify_password('admin', 'CompSuite2025!')</text>
+  <text x="544" y="446" fill="#16a34a" font-size="8">→ AuthUser(role='admin', employee='EMP0001')</text>
+  <text x="544" y="458" fill="#546e7a" font-size="8">bcrypt · 12 rounds · no plaintext stored</text>
+
+  <!-- Stack chips -->
+  <text x="216" y="498" fill="#546e7a" font-size="8">STREAMLIT</text>
+  <text x="282" y="498" fill="#546e7a" font-size="8">·</text>
+  <text x="290" y="498" fill="#546e7a" font-size="8">FASTAPI</text>
+  <text x="344" y="498" fill="#546e7a" font-size="8">·</text>
+  <text x="352" y="498" fill="#546e7a" font-size="8">REACT + TS</text>
+  <text x="420" y="498" fill="#546e7a" font-size="8">·</text>
+  <text x="428" y="498" fill="#546e7a" font-size="8">POWER BI</text>
+  <text x="486" y="498" fill="#546e7a" font-size="8">·</text>
+  <text x="494" y="498" fill="#546e7a" font-size="8">BCRYPT</text>
+  <text x="542" y="498" fill="#546e7a" font-size="8">·</text>
+  <text x="550" y="498" fill="#546e7a" font-size="8">CSV · SEED 42</text>
+</svg>

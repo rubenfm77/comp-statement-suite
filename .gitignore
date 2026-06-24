@@ -11,6 +11,5 @@ venv/
 node_modules/
 dist/
 build/
-# CSVs are committed intentionally (synthetic only) — real data must never be added
-# core/auth/fake_users.csv  ← committed; contains bcrypt hashes, no plaintext
+# CSVs committed intentionally (synthetic only) — real data must never be added
 
